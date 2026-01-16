@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+tldextract
+urllib3
+requests
+beautifulsoup4
+lxml

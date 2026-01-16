@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing URL Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Phishing URL Detection</h1>
+            <p>Enter a URL to check if it is legitimate or a phishing attempt.</p>
+            
+            <form method="post">
+                <input type="text" name="url" placeholder="Enter URL here..." required>
+                <button type="submit">Check URL</button>
+            </form>
+
+            {% if result %}
+            <div class="result {{ 'phishing' if '⚠️' in result else 'legitimate' }}">
+                {{ result }}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>
